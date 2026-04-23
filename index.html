@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Event Registration</title>
+    <script>
+        function validateForm() {
+            let name = document.getElementById("name").value;
+            let email = document.getElementById("email").value;
+
+            if (name === "" || email === "") {
+                alert("All fields are required!");
+                return false;
+            }
+            alert("Registration Successful!");
+            return true;
+        }
+    </script>
+</head>
+
+<body>
+
+<h2>Event Registration Form</h2>
+
+<form onsubmit="return validateForm()">
+
+Name:
+<input type="text" id="name"><br><br>
+
+Email:
+<input type="email" id="email"><br><br>
+
+Phone:
+<input type="text" id="phone"><br><br>
+
+Event Name:
+<input type="text" id="event"><br><br>
+
+<button type="submit">Register</button>
+
+</form>
+
+</body>
+</html>
